@@ -19,7 +19,11 @@ from hello_bot import HelloBot
 
 TECH = {
     # tiers：升本顺序（大厅 -> 主城 -> 城堡）；soldiers：会按"谁少出谁"混着出，能不能出由引擎说了算（can_do）
-    "h": dict(order=["halt", "hbar", "hbla", "hlum"], altar="halt", hero="Hamg", skills=["AHwe", "AHbz", "AHab"],
+    # 人族首发圣骑士：圣光术（治疗）+ 虔诚光环（护甲）对步兵/火枪/骑士这种纯物理部队直接有用；
+    # 大法师的辉煌光环要配大量牧师/女巫才划算，这个示例不出法师部队，所以不用它。
+    # Human opens with the Paladin: Holy Light + Devotion Aura help this all-physical army (footmen/riflemen/knights)
+    # directly; the Archmage's Brilliance Aura only pays off with many casters, which this example never builds.
+    "h": dict(order=["halt", "hbar", "hbla", "hlum"], altar="halt", hero="Hpal", skills=["AHhb", "AHad", "AHds"],
               barracks="hbar", soldiers=["hfoo", "hrif", "hkni"], smith="hbla", upgrades=["Rhme", "Rhar", "Rhra", "Rhla"],
               tiers=["hkee", "hcas"]),
     "o": dict(order=["oalt", "obar", "ofor"], altar="oalt", hero="Obla", skills=["AOwk", "AOcr", "AOmi"],
